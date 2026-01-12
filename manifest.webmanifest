@@ -1,0 +1,8 @@
+{
+  "name": "今月あといくら",
+  "short_name": "今月あと",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000"
+}
